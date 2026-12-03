@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="FinalProjectBudgetTracker2/FinalProjectBudgetTracker2.vcxproj" Id="579cb4a9-15b8-4b58-af46-e9f2ca40bb45" />
+</Solution>
